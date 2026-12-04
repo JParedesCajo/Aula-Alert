@@ -1,0 +1,36 @@
+# Aula-Alert
+# Python 3.11
+# Dependencias de la aplicacion Windows y experimentos
+
+# Vision computacional
+ultralytics==8.4.226
+opencv-python==4.12.0.88
+lap==0.5.14
+
+# Procesamiento de datos y señales
+numpy==2.2.6
+pandas==2.3.3
+scipy==1.17.1
+scikit-image==0.26.0
+PyWavelets==1.9.0
+
+# Machine Learning clasico
+scikit-learn==1.9.1
+joblib==1.6.0
+
+# Visualizacion
+matplotlib==3.11.2
+
+# Alertas por voz
+pyttsx3==2.99
+
+# Pipeline de datos
+kafka-python==3.0.13
+pyarrow==19.0.1
+
+# MLOps
+mlflow==2.22.0
+
+# Utilidades
+requests==2.34.2
+PyYAML==6.0.4

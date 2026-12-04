@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# IDE
+.vscode/
+.idea/
+
+# Variables privadas
+.env
+.env.*
+!.env.example
+
+# Datasets
+/dataset/
+/dataset_backup/
+/dataset_v2/
+/dataset_v3/
+/hard_negatives/
+
+# Pesos y entrenamientos
+/runs/
+*.pt
+!e05_backup.pt
+
+# Evidencias privadas
+/evidence/
+/logs/
+*.mp4
+*.avi
+*.mov
+
+# Infraestructura Docker
+/mlflow_data/
+/stream_output/
+
+# Resultados con imagenes originales
+/figures/final_evaluation/**/*batch*.jpg
+/figures/signal_analysis/*.png
+/figures/scalability/*_frames.csv
+/figures/streaming/stream_predictions.csv
+
+# Archivos temporales
+*.cache
+*.tmp
+*.zip
+*.log
+main_backup.py
+
+# Sistema operativo
+.DS_Store
+Thumbs.db

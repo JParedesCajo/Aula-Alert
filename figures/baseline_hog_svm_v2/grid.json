@@ -1,0 +1,17 @@
+[
+  {
+    "C": 0.01,
+    "f1_recortes_valid": 0.6104294478527608,
+    "training_seconds": 1.5281386999995448
+  },
+  {
+    "C": 0.1,
+    "f1_recortes_valid": 0.6006191950464397,
+    "training_seconds": 2.0521638999925926
+  },
+  {
+    "C": 1.0,
+    "f1_recortes_valid": 0.6099071207430341,
+    "training_seconds": 2.9959659000160173
+  }
+]

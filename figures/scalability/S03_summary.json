@@ -1,0 +1,23 @@
+{
+  "experiment": "S03",
+  "configured_fps": 10,
+  "frames_sent": 100,
+  "frames_persisted": 100,
+  "valid_predictions": 100,
+  "duplicates": 0,
+  "missing_frames": 0,
+  "invalid_predictions": 0,
+  "delivery_pct": 100.0,
+  "producer_duration_s": 12.401578903198242,
+  "total_duration_s": 21.275404691696167,
+  "actual_input_fps": 8.063489397645247,
+  "observed_throughput_fps": 4.700263118333547,
+  "service_mean_ms": 186.72762,
+  "service_p95_ms": 247.02304999999998,
+  "pipeline_mean_ms": 4475.9402656699995,
+  "pipeline_p50_ms": 4536.417036999999,
+  "pipeline_p95_ms": 7566.2426915999995,
+  "drain_observed_s": 8.873825788497925,
+  "frames_with_detections": 63,
+  "complete": true
+}
